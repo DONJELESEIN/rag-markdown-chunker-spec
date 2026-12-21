@@ -1,0 +1,36 @@
+{
+  "schema_version": "2026.1",
+  "updated": "2026-12-21",
+  "maintainer": "DocReady RAG (Open Reference Specification)",
+  "license": "MIT",
+  "jsonl_record_schema": {
+    "required_fields": ["id", "chunk_index", "section_path", "breadcrumbs", "token_estimate", "has_table", "content", "metadata"],
+    "breadcrumb_separator": " > "
+  },
+  "token_budget_presets": [
+    {
+      "name": "precision-256",
+      "max_tokens": 256,
+      "recommended_overlap": 32,
+      "best_for": "FAQ retrieval, dense technical reference tables, high-precision reranking"
+    },
+    {
+      "name": "balanced-512",
+      "max_tokens": 512,
+      "recommended_overlap": 64,
+      "best_for": "General enterprise documentation, SaaS manuals, policy & compliance RAG"
+    },
+    {
+      "name": "context-1024",
+      "max_tokens": 1024,
+      "recommended_overlap": 128,
+      "best_for": "Financial reports, multi-column contract clauses, long-context synthesis"
+    }
+  ],
+  "vector_store_mappings": {
+    "langchain": { "pageContent": "content", "metadata": ["section_path", "breadcrumbs", "chunk_index", "has_table"] },
+    "llamaindex": { "text": "content", "metadata": ["section_path", "breadcrumbs", "token_estimate"] },
+    "pinecone": { "id": "id", "metadata": ["section_path", "has_table", "content"] },
+    "supabase_pgvector": { "content_column": "content", "metadata_jsonb": ["section_path", "breadcrumbs", "chunk_index", "has_table"] }
+  }
+}

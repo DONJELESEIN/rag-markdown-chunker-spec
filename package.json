@@ -1,0 +1,32 @@
+{
+  "name": "rag-markdown-chunker-spec",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js 22+ heading-aware, table-preserving Markdown to RAG JSONL starter chunker & 2026 RAG chunking spec dataset.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "chunk-md": "./bin/chunk-md.mjs"
+  },
+  "exports": {
+    ".": "./bin/chunk-md.mjs",
+    "./data/rag-chunking-benchmarks-2026.json": "./data/rag-chunking-benchmarks-2026.json"
+  },
+  "scripts": {
+    "check": "node --check bin/chunk-md.mjs examples/docready-api-integration.mjs tests/chunker.test.mjs",
+    "test": "node --test tests/chunker.test.mjs"
+  },
+  "keywords": [
+    "rag",
+    "markdown-chunker",
+    "jsonl",
+    "langchain",
+    "llamaindex",
+    "pinecone",
+    "supabase-pgvector",
+    "table-preserving",
+    "zero-dependency"
+  ]
+}
