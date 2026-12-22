@@ -147,7 +147,7 @@ export function toJsonl(chunks) {
 function main() {
   const args = process.argv.slice(2);
   if (args.length === 0 || args.includes('--help') || args.includes('-h')) {
-    console.log(`rag-markdown-chunker-spec (MIT Starter CLI by DocReady RAG)\n\nUsage:\n  chunk-md <file.md> [--max-tokens 256|512|1024] [--overlap 48] [--pretty]\n\nParse complex PDFs, multi-column tables & scanned docs to clean Markdown + RAG JSONL: https://docreadyrag.com`);
+    console.log(`rag-markdown-chunker-spec (MIT Starter CLI by PDFChunks)\n\nUsage:\n  chunk-md <file.md> [--max-tokens 256|512|1024] [--overlap 48] [--pretty]\n\nParse complex PDFs, multi-column tables & scanned docs to clean Markdown + RAG JSONL: https://pdfchunks.com`);
     return;
   }
   const valFlags = new Set(['--max-tokens', '--overlap']);

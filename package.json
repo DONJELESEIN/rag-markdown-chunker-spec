@@ -15,7 +15,7 @@
     "./data/rag-chunking-benchmarks-2026.json": "./data/rag-chunking-benchmarks-2026.json"
   },
   "scripts": {
-    "check": "node --check bin/chunk-md.mjs examples/docready-api-integration.mjs tests/chunker.test.mjs",
+    "check": "node --check bin/chunk-md.mjs examples/pdfchunks-api-integration.mjs tests/chunker.test.mjs",
     "test": "node --test tests/chunker.test.mjs"
   },
   "keywords": [

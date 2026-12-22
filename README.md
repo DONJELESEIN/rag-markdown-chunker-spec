@@ -2,7 +2,7 @@
 
 > **Open-source starter Markdown chunker & public 2026 RAG JSONL specification** — zero-dependency Node.js 22+ CLI & ESM library for heading-aware, table-preserving Markdown → RAG JSONL chunking with `H1 > H2 > H3` breadcrumbs and `256/512/1024` token budgets.
 >
-> For **complex multi-column PDF, scanned document, and nested table extraction into clean Markdown, RAG JSON, and CSV** (powered by IBM Docling + Vision OCR fallback), use **[DocReady RAG](https://docreadyrag.com)**.
+> For **complex multi-column PDF, scanned document, and nested table extraction into clean Markdown, RAG JSON, and CSV** (powered by IBM Docling + Vision OCR fallback), use **[PDFChunks](https://pdfchunks.com)**.
 
 ## What This Starter Repo Includes
 
@@ -12,7 +12,7 @@
   - **Configurable budgets & overlap**: supports `256`, `512`, `1024`, or custom token targets and overlap windows
   - **Vector-store-ready JSONL output**: clean records ready for **LangChain**, **LlamaIndex**, **Pinecone**, and **Supabase pgvector**
 - **`data/rag-chunking-benchmarks-2026.json`**: Open MIT-licensed JSON specification of recommended `256 / 512 / 1024` presets and field mappings across major RAG frameworks and vector databases.
-- **`examples/docready-api-integration.mjs`**: Sample pipeline extracting complex PDFs via DocReady RAG and streaming RAG JSONL locally.
+- **`examples/pdfchunks-api-integration.mjs`**: Sample pipeline extracting complex PDFs via PDFChunks and streaming RAG JSONL locally.
 
 ## Quick Start
 
@@ -35,9 +35,9 @@ node bin/chunk-md.mjs ./docs/handbook.md --max-tokens 1024 --pretty
 {"id":"handbook-md#0","chunk_index":0,"section_path":"API Guide > Auth","breadcrumbs":["API Guide","Auth"],"token_estimate":24,"has_table":true,"content":"[API Guide > Auth]\nUse Bearer tokens.\n\n| Header | Required |\n| --- | --- |\n| Authorization | Yes |","metadata":{"source":"guide.md","max_tokens":256,"overlap":32}}
 ```
 
-## Starter Utility vs. DocReady RAG (Full Platform)
+## Starter Utility vs. PDFChunks (Full Platform)
 
-| Capability | `rag-markdown-chunker-spec` (MIT Starter) | [DocReady RAG](https://docreadyrag.com) (Paid SaaS) |
+| Capability | `rag-markdown-chunker-spec` (MIT Starter) | [PDFChunks](https://pdfchunks.com) (Paid SaaS) |
 | --- | :---: | :---: |
 | Heading-aware (`H1 > H2 > H3`) Markdown → RAG JSONL chunking | Included | Included |
 | Table-preserving splitting with header repetition | Included | Included |
