@@ -1,0 +1,33 @@
+{
+  "title": "rag-markdown-chunker-spec: Heading-Aware, Table-Preserving Markdown to RAG JSONL Chunker & 2026 Spec",
+  "description": "Zero-dependency Node.js 22+ ESM library, CLI, and 2026 reference specification for heading-aware, table-preserving and code-preserving Markdown-to-RAG JSONL chunking with H1>H2>H3 breadcrumbs. Companion open-source specification for PDFChunks (https://pdfchunks.com/).",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Zigha, Ibrahim"
+    }
+  ],
+  "keywords": [
+    "rag",
+    "markdown-chunker",
+    "jsonl",
+    "llm",
+    "langchain",
+    "llamaindex",
+    "nodejs"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://pdfchunks.com/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://pdfchunks.com/llms.txt",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
